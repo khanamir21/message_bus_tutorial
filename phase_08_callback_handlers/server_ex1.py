@@ -3,51 +3,37 @@ from server_2 import Server
 server = Server(debug=False)
 
 
-@server.command("hello")
+@server.command("hello", "Returns a greeting")
 def hello(client_id):
     return "Hello Client"
 
 
-@server.command("time")
+@server.command("time", "Returns current server time")
 def time_cmd(client_id):
     from datetime import datetime
 
     return datetime.now()
 
 
-@server.command("echo")
+@server.command("echo", "Echoes supplied text")
 def echo(client_id, *args):
     return " ".join(args)
 
 
-@server.command("add")
+@server.command("add", "Adds two numbers")
 def add(client_id, a, b):
     return int(a) + int(b)
 
 
-@server.command("help")
+@server.command("help", "Shows available commands")
 def help_handler(client_id):
-    return """
-Available Commands
 
-help
-    Show this help
+    lines = ["Available Commands", ""]
 
-hello
-    Returns a greeting
+    for command, help_text in sorted(server.command_help.items()):
+        lines.append(f"{command:<10} {help_text}")
 
-time
-    Returns current server time
-
-echo <text>
-    Echoes the supplied text
-
-add <a> <b>
-    Adds two numbers
-
-quit
-    Disconnects from server
-""".strip()
+    return "\n".join(lines)
 
 
 server.run()

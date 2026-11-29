@@ -15,6 +15,7 @@ class Server:
         self.port = port
         self.debug = debug
         self.report_interval = report_interval
+        self.command_help = {}
 
         self.total_messages = 0
         self.client_stats = {}
@@ -23,7 +24,7 @@ class Server:
 
         self.stats_lock = threading.Lock()
 
-    def command(self, name):
+    def command(self, name, help_text=""):
         """
         Register a command handler.
 
@@ -36,6 +37,7 @@ class Server:
 
         def decorator(func):
             self.command_handlers[name.lower()] = func
+            self.command_help[name.lower()] = help_text
             return func
 
         return decorator
