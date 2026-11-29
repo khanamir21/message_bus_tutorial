@@ -64,9 +64,7 @@ class Server:
 
                 for client_id in self.client_stats:
                     current = self.client_stats[client_id]
-
                     previous = last_client_stats.get(client_id, 0)
-
                     rate = (current - previous) / self.report_interval
 
                     print(f"{client_id}: {rate:,.2f} msg/sec")
@@ -151,11 +149,8 @@ class Server:
     def run(self):
 
         server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-
         server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-
         server.bind((self.host, self.port))
-
         server.listen()
 
         print(f"Serving on {self.host}:{self.port}")
