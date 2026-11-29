@@ -13,8 +13,11 @@ sock.connect(("127.0.0.1", 8888))
 logging.info("Connected to server at 127.0.0.1 on port 8888")  # noqa: LOG015
 
 # Send a byte string "hello world" to the server
-sock.sendall(b"hello world")
+sock.sendall(b"hello")
 logging.info("Message sent to server")  # noqa: LOG015
+
+response = sock.recv(1024)
+logging.info(f"Response received from server: {response.decode()}")
 
 # Close the socket to clean up resources
 sock.close()
