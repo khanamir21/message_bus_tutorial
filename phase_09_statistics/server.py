@@ -1,102 +1,140 @@
 import socket
 import threading
+from statistics import Statistics
+
+from protocol import (
+    recv_message,
+    send_message,
+)
 
 
-class TCPServer:
-    def __init__(self, host, port):
+class Server:
+    def __init__(
+        self,
+        host="127.0.0.1",
+        port=8888,
+    ):
         self.host = host
         self.port = port
-        self._message_handler = None
 
-    def on_message(self, func):
-        """
-        Register a callback function.
+        self.command_handlers = {}
+        self.command_help = {}
 
-        Usage:
+        self.stats = Statistics()
 
-        @server.on_message
-        def handler(client_id, msg):
-            ...
-        """
-        self._message_handler = func
-        return func
+    def command(
+        self,
+        name,
+        help_text="",
+    ):
+        def decorator(func):
+            self.command_handlers[name.lower()] = func
+            self.command_help[name.lower()] = help_text
+            return func
 
-    def handle_client(self, conn, addr):
+        return decorator
 
-        print(f"Client connected: {addr}")
+    def execute_command(
+        self,
+        client_id,
+        message,
+    ):
+
+        parts = message.split()
+
+        if not parts:
+            return "Empty command"
+
+        cmd = parts[0].lower()
+        args = parts[1:]
+
+        handler = self.command_handlers.get(cmd)
+
+        if handler is None:
+            return f"Unknown command: {cmd}"
+
+        try:
+            return handler(client_id, *args)
+
+        except TypeError as ex:
+            return f"Invalid arguments: {ex}"
+
+        except Exception as ex:
+            return f"Command error: {ex}"
+
+    def handle_client(
+        self,
+        conn,
+        addr,
+    ):
+
+        client_id = f"{addr[0]}:{addr[1]}"
+
+        self.stats.connect(client_id)
+
+        print(f"Connected by {client_id}")
 
         try:
             while True:
-                data = conn.recv(1024)
+                message = recv_message(conn)
+                self.stats.record_message(client_id)
 
-                if not data:
+                if message.lower() == "quit":
+                    send_message(conn, "Goodbye")
                     break
 
-                msg = data.decode()
+                response = self.execute_command(
+                    client_id,
+                    message,
+                )
 
-                print(f"[{addr}] Received: {msg}")
-
-                if self._message_handler:
-                    response = self._message_handler(addr, msg)
-
-                    if response is not None:
-                        conn.sendall(str(response).encode())
-
-                else:
-                    conn.sendall(b"No handler registered")
-
-                if msg.lower() == "quit":
-                    break
+                send_message(conn, response)
 
         except ConnectionResetError:
-            print(f"Connection reset by {addr}")
+            print(f"{client_id} reset connection")
+
+        except BrokenPipeError:
+            print(f"{client_id} disconnected")
+
+        except Exception as ex:
+            print(f"Unexpected error for {client_id}: {ex}")
 
         finally:
-            conn.close()
-            print(f"Client disconnected: {addr}")
+            self.stats.disconnect(client_id)
 
-    def start(self):
-        sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-        sock.bind((self.host, self.port))
+            conn.close()
+
+            print(f"Connection closed: {client_id}")
+
+    def run(self):
+
+        sock = socket.socket(
+            socket.AF_INET,
+            socket.SOCK_STREAM,
+        )
+        sock.setsockopt(
+            socket.SOL_SOCKET,
+            socket.SO_REUSEADDR,
+            1,
+        )
+        sock.bind(
+            (
+                self.host,
+                self.port,
+            )
+        )
         sock.listen()
 
-        print(f"Server listening on {self.host}:{self.port}")
+        print(f"Serving on {self.host}:{self.port}")
+        threading.Thread(
+            target=self.stats.reporter,
+            daemon=True,
+        ).start()
+        while True:
+            conn, addr = sock.accept()
 
-        try:
-            while True:
-                conn, addr = sock.accept()
-                threading.Thread(
-                    target=self.handle_client, args=(conn, addr), daemon=True
-                ).start()
-
-        except KeyboardInterrupt:
-            print("\nServer stopping...")
-
-        finally:
-            sock.close()
-
-
-server = TCPServer("127.0.0.1", 8888)
-
-
-@server.on_message
-def handle(client_id, msg):
-
-    print(f"Handler called for {client_id}")
-
-    if msg.lower() == "hello":
-        return "Hello Client"
-
-    if msg.lower() == "time":
-        from datetime import datetime
-
-        return datetime.now().strftime("%H:%M:%S")
-
-    if msg.lower() == "quit":
-        return "Goodbye"
-
-    return f"Echo: {msg}"
-
-
-if __name__ == "__main__":
-    server.start()
+            threading.Thread(
+                target=self.handle_client,
+                args=(conn, addr),
+                daemon=True,
+            ).start()

@@ -1,27 +1,41 @@
 import socket
 
-sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-sock.connect(("127.0.0.1", 8888))
+from protocol import recv_message, send_message
 
-print("Connected to 127.0.0.1:8888")
 
-try:
-    while True:
-        message = input("> ")
-        sock.sendall(message.encode())
-        data = sock.recv(1024)
+class Client:
+    def __init__(
+        self,
+        host="127.0.0.1",
+        port=8888,
+    ):
+        self.sock = socket.socket(
+            socket.AF_INET,
+            socket.SOCK_STREAM,
+        )
 
-        if not data:
-            print("Server disconnected")
-            break
+        self.sock.connect((host, port))
 
-        response = data.decode()
-        print(f"Server: {response}")
+    def send(self, message):
+        send_message(self.sock, message)
+        return recv_message(self.sock)
 
-        if message.lower() == "quit":
-            break
+    def close(self):
 
-finally:
-    sock.close()
+        try:
+            send_message(self.sock, "quit")
+        except Exception:
+            pass
 
-    print("Socket closed")
+        self.sock.close()
+
+    def __enter__(self):
+        return self
+
+    def __exit__(
+        self,
+        exc_type,
+        exc_val,
+        exc_tb,
+    ):
+        self.close()
