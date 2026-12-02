@@ -82,7 +82,7 @@ server = TCPServer("127.0.0.1", 8888)
 @server.on_message
 def handle(client_id, msg):
 
-    print(f"Handler called for {client_id}")
+    print(f"Handler called for {msg.lower()} by {client_id}")
 
     if msg.lower() == "hello":
         return "Hello Client"
