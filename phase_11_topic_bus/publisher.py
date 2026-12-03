@@ -9,9 +9,8 @@ from client import Client
 
 def random_text(length=20):
 
-    return "".join(
-        random.choice(string.ascii_letters + string.digits) for _ in range(length)
-    )
+    return "".join(random.choice(string.ascii_letters + string.digits)
+                   for _ in range(length))
 
 
 with Client() as client:

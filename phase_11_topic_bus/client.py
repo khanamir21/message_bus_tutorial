@@ -21,7 +21,6 @@ class Client:
         )
 
         self.sock.connect((host, port))
-
         self.connected = True
 
     def _handle_disconnect(

@@ -22,15 +22,12 @@ NUM_SUBSCRIBERS = 50
 
 
 def subscriber_worker(index):
-
     topic = random.choice(TOPICS)
-
     client = Client()
 
     response = client.subscribe(topic)
 
     print(f"Subscriber {index} subscribed to {topic}")
-
     print(
         json.dumps(
             response,
@@ -43,7 +40,6 @@ def subscriber_worker(index):
     try:
         while True:
             message = client.receive()
-
             msg_type = message.get("type")
 
             #
