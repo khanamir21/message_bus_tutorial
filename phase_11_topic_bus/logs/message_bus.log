@@ -1,0 +1,1378 @@
+2026-12-03 20:48:41,594 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 20:48:50,145 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 20:56:25,801 | INFO     | Server | PHASE 11 TOPIC BUS
+2026-12-03 20:56:25,801 | INFO     | Server | Serving on 127.0.0.1:10000
+2026-12-03 20:56:45,991 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 20:56:45,991 | INFO     | Server | Accepted connection from 127.0.0.1:16888
+2026-12-03 20:56:45,992 | INFO     | Server | Connected: 127.0.0.1:16888
+2026-12-03 20:57:05,292 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 20:57:05,292 | INFO     | Server | Accepted connection from 127.0.0.1:16891
+2026-12-03 20:57:05,293 | INFO     | Server | Connected: 127.0.0.1:16891
+2026-12-03 20:57:26,941 | INFO     | Server | Disconnected: 127.0.0.1:16891
+2026-12-03 20:57:28,306 | ERROR    | Client | Server disconnected: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-03 21:14:06,704 | INFO     | PubSubBroker | Creating broker
+2026-12-03 21:14:06,705 | INFO     | PubSubBroker | Heartbeat loop running
+2026-12-03 21:14:06,705 | INFO     | PubSubBroker | Heartbeat thread started
+2026-12-03 21:14:06,707 | INFO     | Server | PHASE 11 TOPIC BUS
+2026-12-03 21:14:06,708 | INFO     | Server | Serving on 127.0.0.1:10000
+2026-12-03 21:14:16,706 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:14:17,724 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:14:17,725 | INFO     | Server | Accepted connection from 127.0.0.1:17152
+2026-12-03 21:14:17,726 | INFO     | Server | Connected: 127.0.0.1:17152
+2026-12-03 21:14:24,782 | INFO     | Server | Accepted connection from 127.0.0.1:17153
+2026-12-03 21:14:24,783 | INFO     | Server | Connected: 127.0.0.1:17153
+2026-12-03 21:14:24,784 | INFO     | PubSubBroker | Client 127.0.0.1:17153 subscribed to news
+2026-12-03 21:14:24,784 | INFO     | Subscriber | Subscribed response:
+{
+    "type": "response",
+    "status": "ok",
+    "message": "Subscribed to news"
+}
+2026-12-03 21:14:24,785 | INFO     | Subscriber | Listening on 'news'
+2026-12-03 21:14:26,707 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=1
+2026-12-03 21:14:29,713 | INFO     | PubSubBroker | Publishing topic=news to 1 subscriber(s)
+2026-12-03 21:14:29,714 | INFO     | Subscriber | 
+================================================================================
+{
+    "type": "event",
+    "topic": "news",
+    "payload": {
+        "message_id": 1,
+        "timestamp": 1796354069.7133238,
+        "text": "udpate"
+    }
+}
+================================================================================
+2026-12-03 21:14:36,708 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=1
+2026-12-03 21:14:39,222 | INFO     | PubSubBroker | Publishing topic=news to 1 subscriber(s)
+2026-12-03 21:14:39,222 | INFO     | Subscriber | 
+================================================================================
+{
+    "type": "event",
+    "topic": "news",
+    "payload": {
+        "message_id": 2,
+        "timestamp": 1796354079.2216868,
+        "text": "update 12"
+    }
+}
+================================================================================
+2026-12-03 21:14:46,710 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=1
+2026-12-03 21:14:54,433 | INFO     | PubSubBroker | Removed client 127.0.0.1:17152
+2026-12-03 21:14:54,433 | INFO     | Server | Disconnected: 127.0.0.1:17152
+2026-12-03 21:14:56,712 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=1
+2026-12-03 21:15:00,721 | INFO     | PubSubBroker | Removed client 127.0.0.1:17153
+2026-12-03 21:15:00,722 | INFO     | Server | Disconnected: 127.0.0.1:17153
+2026-12-03 21:15:06,713 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:15:16,715 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:15:26,715 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:15:36,716 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:15:46,717 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:15:56,718 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:16:03,641 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:16:03,641 | INFO     | Server | Accepted connection from 127.0.0.1:17198
+2026-12-03 21:16:03,641 | INFO     | Publisher | Publisher started
+2026-12-03 21:16:03,642 | INFO     | Server | Connected: 127.0.0.1:17198
+2026-12-03 21:16:06,719 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:16:16,720 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:16:18,369 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:16:18,369 | INFO     | Server | Accepted connection from 127.0.0.1:17199
+2026-12-03 21:16:18,371 | INFO     | Server | Connected: 127.0.0.1:17199
+2026-12-03 21:16:18,371 | INFO     | PubSubBroker | Client 127.0.0.1:17199 subscribed to news
+2026-12-03 21:16:18,372 | INFO     | Subscriber | Subscribed response:
+{
+    "type": "response",
+    "status": "ok",
+    "message": "Subscribed to news"
+}
+2026-12-03 21:16:18,373 | INFO     | Subscriber | Listening on 'news'
+2026-12-03 21:16:23,749 | INFO     | Publisher | Publishing topic=news message_id=1
+2026-12-03 21:16:23,750 | INFO     | PubSubBroker | Publishing topic=news to 1 subscriber(s)
+2026-12-03 21:16:23,751 | INFO     | Subscriber | 
+================================================================================
+{
+    "type": "event",
+    "topic": "news",
+    "payload": {
+        "message_id": 1,
+        "timestamp": 1796354183.7496092,
+        "created_at": "2026-12-04T03:16:23.749617+00:00",
+        "text": "update for news"
+    }
+}
+================================================================================
+2026-12-03 21:16:23,751 | INFO     | Publisher | Publish response:
+{
+    "type": "response",
+    "status": "ok",
+    "subscribers": 1
+}
+2026-12-03 21:16:26,722 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=1
+2026-12-03 21:16:36,724 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=1
+2026-12-03 21:16:45,305 | INFO     | PubSubBroker | Removed client 127.0.0.1:17199
+2026-12-03 21:16:45,306 | INFO     | Server | Disconnected: 127.0.0.1:17199
+2026-12-03 21:16:46,726 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:16:47,887 | INFO     | PubSubBroker | Removed client 127.0.0.1:17198
+2026-12-03 21:16:47,888 | INFO     | Server | Disconnected: 127.0.0.1:17198
+2026-12-03 21:16:56,727 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:17:06,728 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=0
+2026-12-03 21:17:14,770 | INFO     | Server | Accepted connection from 127.0.0.1:17208
+2026-12-03 21:17:14,770 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,770 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,770 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,772 | INFO     | Server | Connected: 127.0.0.1:17208
+2026-12-03 21:17:14,770 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,771 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,772 | INFO     | Server | Accepted connection from 127.0.0.1:17209
+2026-12-03 21:17:14,772 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,773 | INFO     | PubSubBroker | Client 127.0.0.1:17208 subscribed to news
+2026-12-03 21:17:14,772 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,773 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,774 | INFO     | Server | Connected: 127.0.0.1:17209
+2026-12-03 21:17:14,774 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,774 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,774 | INFO     | Server | Accepted connection from 127.0.0.1:17210
+2026-12-03 21:17:14,775 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,776 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,776 | INFO     | PubSubBroker | Client 127.0.0.1:17209 subscribed to weather
+2026-12-03 21:17:14,777 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,777 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,777 | INFO     | Server | Connected: 127.0.0.1:17210
+2026-12-03 21:17:14,778 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,777 | INFO     | Server | Accepted connection from 127.0.0.1:17211
+2026-12-03 21:17:14,778 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,778 | INFO     | PubSubBroker | Client 127.0.0.1:17210 subscribed to weather.tx
+2026-12-03 21:17:14,779 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,779 | INFO     | Server | Connected: 127.0.0.1:17211
+2026-12-03 21:17:14,780 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,779 | INFO     | Server | Accepted connection from 127.0.0.1:17212
+2026-12-03 21:17:14,780 | INFO     | PubSubBroker | Client 127.0.0.1:17211 subscribed to sports.nba
+2026-12-03 21:17:14,780 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,784 | INFO     | Server | Connected: 127.0.0.1:17212
+2026-12-03 21:17:14,784 | INFO     | Server | Accepted connection from 127.0.0.1:17213
+2026-12-03 21:17:14,780 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,785 | INFO     | PubSubBroker | Client 127.0.0.1:17212 subscribed to weather.tx
+2026-12-03 21:17:14,793 | INFO     | Server | Connected: 127.0.0.1:17213
+2026-12-03 21:17:14,793 | INFO     | Server | Accepted connection from 127.0.0.1:17214
+2026-12-03 21:17:14,794 | INFO     | PubSubBroker | Client 127.0.0.1:17213 subscribed to finance
+2026-12-03 21:17:14,781 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,797 | INFO     | Server | Connected: 127.0.0.1:17214
+2026-12-03 21:17:14,797 | INFO     | Server | Accepted connection from 127.0.0.1:17215
+2026-12-03 21:17:14,786 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,798 | INFO     | PubSubBroker | Client 127.0.0.1:17214 subscribed to sports.nba
+2026-12-03 21:17:14,801 | INFO     | Server | Connected: 127.0.0.1:17215
+
+2026-12-03 21:17:14,796 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,804 | INFO     | PubSubBroker | Client 127.0.0.1:17215 subscribed to sports
+2026-12-03 21:17:14,802 | INFO     | Server | Accepted connection from 127.0.0.1:17216
+2026-12-03 21:17:14,797 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,812 | INFO     | Server | Connected: 127.0.0.1:17216
+2026-12-03 21:17:14,812 | INFO     | Server | Accepted connection from 127.0.0.1:17217
+2026-12-03 21:17:14,812 | INFO     | PubSubBroker | Client 127.0.0.1:17216 subscribed to sports.nfl
+2026-12-03 21:17:14,799 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,816 | INFO     | Server | Connected: 127.0.0.1:17217
+2026-12-03 21:17:14,816 | INFO     | Server | Accepted connection from 127.0.0.1:17218
+2026-12-03 21:17:14,801 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,817 | INFO     | PubSubBroker | Client 127.0.0.1:17217 subscribed to news
+2026-12-03 21:17:14,822 | INFO     | Server | Connected: 127.0.0.1:17218
+2026-12-03 21:17:14,822 | INFO     | Server | Accepted connection from 127.0.0.1:17219
+2026-12-03 21:17:14,822 | INFO     | PubSubBroker | Client 127.0.0.1:17218 subscribed to weather
+2026-12-03 21:17:14,804 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,824 | INFO     | Server | Connected: 127.0.0.1:17219
+2026-12-03 21:17:14,825 | INFO     | Server | Accepted connection from 127.0.0.1:17220
+2026-12-03 21:17:14,826 | INFO     | PubSubBroker | Client 127.0.0.1:17219 subscribed to news
+2026-12-03 21:17:14,809 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,829 | INFO     | Server | Connected: 127.0.0.1:17220
+2026-12-03 21:17:14,829 | INFO     | Server | Accepted connection from 127.0.0.1:17221
+2026-12-03 21:17:14,812 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,830 | INFO     | PubSubBroker | Client 127.0.0.1:17220 subscribed to news
+2026-12-03 21:17:14,833 | INFO     | Server | Connected: 127.0.0.1:17221
+2026-12-03 21:17:14,815 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,833 | INFO     | Server | Accepted connection from 127.0.0.1:17222
+2026-12-03 21:17:14,834 | INFO     | PubSubBroker | Client 127.0.0.1:17221 subscribed to weather.tx
+2026-12-03 21:17:14,817 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,837 | INFO     | Server | Connected: 127.0.0.1:17222
+2026-12-03 21:17:14,837 | INFO     | Server | Accepted connection from 127.0.0.1:17223
+2026-12-03 21:17:14,818 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,839 | INFO     | PubSubBroker | Client 127.0.0.1:17222 subscribed to sports
+2026-12-03 21:17:14,844 | INFO     | Server | Connected: 127.0.0.1:17223
+2026-12-03 21:17:14,823 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,845 | INFO     | Server | Accepted connection from 127.0.0.1:17224
+2026-12-03 21:17:14,846 | INFO     | PubSubBroker | Client 127.0.0.1:17223 subscribed to news
+2026-12-03 21:17:14,825 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,849 | INFO     | Server | Connected: 127.0.0.1:17224
+2026-12-03 21:17:14,826 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,849 | INFO     | Server | Accepted connection from 127.0.0.1:17225
+2026-12-03 21:17:14,850 | INFO     | PubSubBroker | Client 127.0.0.1:17224 subscribed to weather.tx
+2026-12-03 21:17:14,829 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,854 | INFO     | Server | Connected: 127.0.0.1:17225
+2026-12-03 21:17:14,854 | INFO     | Server | Accepted connection from 127.0.0.1:17226
+2026-12-03 21:17:14,854 | INFO     | PubSubBroker | Client 127.0.0.1:17225 subscribed to sports
+2026-12-03 21:17:14,860 | INFO     | Server | Connected: 127.0.0.1:17226
+2026-12-03 21:17:14,830 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,860 | INFO     | Server | Accepted connection from 127.0.0.1:17227
+2026-12-03 21:17:14,860 | INFO     | PubSubBroker | Client 127.0.0.1:17226 subscribed to sports.nfl
+2026-12-03 21:17:14,832 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,862 | INFO     | Server | Connected: 127.0.0.1:17227
+2026-12-03 21:17:14,863 | INFO     | Server | Accepted connection from 127.0.0.1:17228
+2026-12-03 21:17:14,833 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,864 | INFO     | PubSubBroker | Client 127.0.0.1:17227 subscribed to finance
+2026-12-03 21:17:14,866 | INFO     | Server | Connected: 127.0.0.1:17228
+2026-12-03 21:17:14,867 | INFO     | Server | Accepted connection from 127.0.0.1:17229
+2026-12-03 21:17:14,835 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,868 | INFO     | PubSubBroker | Client 127.0.0.1:17228 subscribed to finance
+2026-12-03 21:17:14,874 | INFO     | Server | Connected: 127.0.0.1:17229
+2026-12-03 21:17:14,838 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,875 | INFO     | Server | Accepted connection from 127.0.0.1:17230
+2026-12-03 21:17:14,875 | INFO     | PubSubBroker | Client 127.0.0.1:17229 subscribed to sports.nba
+2026-12-03 21:17:14,841 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,878 | INFO     | Server | Connected: 127.0.0.1:17230
+2026-12-03 21:17:14,878 | INFO     | Server | Accepted connection from 127.0.0.1:17231
+2026-12-03 21:17:14,846 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,879 | INFO     | PubSubBroker | Client 127.0.0.1:17230 subscribed to news
+2026-12-03 21:17:14,882 | INFO     | Server | Connected: 127.0.0.1:17231
+2026-12-03 21:17:14,848 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,882 | INFO     | Server | Accepted connection from 127.0.0.1:17232
+2026-12-03 21:17:14,883 | INFO     | PubSubBroker | Client 127.0.0.1:17231 subscribed to finance.stocks
+2026-12-03 21:17:14,849 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,886 | INFO     | Server | Connected: 127.0.0.1:17232
+2026-12-03 21:17:14,886 | INFO     | Server | Accepted connection from 127.0.0.1:17233
+2026-12-03 21:17:14,850 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,889 | INFO     | PubSubBroker | Client 127.0.0.1:17232 subscribed to finance.stocks
+2026-12-03 21:17:14,893 | INFO     | Server | Connected: 127.0.0.1:17233
+2026-12-03 21:17:14,852 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,893 | INFO     | Server | Accepted connection from 127.0.0.1:17234
+2026-12-03 21:17:14,894 | INFO     | PubSubBroker | Client 127.0.0.1:17233 subscribed to weather.tx
+2026-12-03 21:17:14,855 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,897 | INFO     | Server | Connected: 127.0.0.1:17234
+2026-12-03 21:17:14,897 | INFO     | Server | Accepted connection from 127.0.0.1:17235
+2026-12-03 21:17:14,861 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:14,898 | INFO     | PubSubBroker | Client 127.0.0.1:17234 subscribed to weather.tx
+2026-12-03 21:17:14,901 | INFO     | Server | Connected: 127.0.0.1:17235
+2026-12-03 21:17:14,901 | INFO     | Server | Accepted connection from 127.0.0.1:17236
+2026-12-03 21:17:14,902 | INFO     | PubSubBroker | Client 127.0.0.1:17235 subscribed to sports.nba
+2026-12-03 21:17:14,907 | INFO     | Server | Connected: 127.0.0.1:17236
+2026-12-03 21:17:14,908 | INFO     | Server | Accepted connection from 127.0.0.1:17237
+2026-12-03 21:17:14,911 | INFO     | Server | Connected: 127.0.0.1:17237
+2026-12-03 21:17:14,908 | INFO     | PubSubBroker | Client 127.0.0.1:17236 subscribed to sports.nfl
+2026-12-03 21:17:14,912 | INFO     | PubSubBroker | Client 127.0.0.1:17237 subscribed to weather
+2026-12-03 21:17:14,911 | INFO     | Server | Accepted connection from 127.0.0.1:17238
+2026-12-03 21:17:14,916 | INFO     | Server | Connected: 127.0.0.1:17238
+2026-12-03 21:17:14,916 | INFO     | Server | Accepted connection from 127.0.0.1:17239
+2026-12-03 21:17:14,916 | INFO     | PubSubBroker | Client 127.0.0.1:17238 subscribed to weather
+2026-12-03 21:17:14,921 | INFO     | Server | Connected: 127.0.0.1:17239
+2026-12-03 21:17:14,921 | INFO     | Server | Accepted connection from 127.0.0.1:17240
+2026-12-03 21:17:14,921 | INFO     | PubSubBroker | Client 127.0.0.1:17239 subscribed to finance.stocks
+2026-12-03 21:17:14,924 | INFO     | Server | Connected: 127.0.0.1:17240
+2026-12-03 21:17:14,924 | INFO     | Server | Accepted connection from 127.0.0.1:17241
+2026-12-03 21:17:14,925 | INFO     | PubSubBroker | Client 127.0.0.1:17240 subscribed to finance
+2026-12-03 21:17:14,928 | INFO     | Server | Connected: 127.0.0.1:17241
+2026-12-03 21:17:14,928 | INFO     | Server | Accepted connection from 127.0.0.1:17242
+2026-12-03 21:17:14,930 | INFO     | PubSubBroker | Client 127.0.0.1:17241 subscribed to finance
+2026-12-03 21:17:14,933 | INFO     | Server | Connected: 127.0.0.1:17242
+2026-12-03 21:17:14,933 | INFO     | Server | Accepted connection from 127.0.0.1:17243
+2026-12-03 21:17:14,935 | INFO     | PubSubBroker | Client 127.0.0.1:17242 subscribed to sports.nba
+2026-12-03 21:17:14,940 | INFO     | Server | Connected: 127.0.0.1:17243
+2026-12-03 21:17:14,941 | INFO     | Server | Accepted connection from 127.0.0.1:17244
+2026-12-03 21:17:14,941 | INFO     | PubSubBroker | Client 127.0.0.1:17243 subscribed to finance.stocks
+2026-12-03 21:17:14,945 | INFO     | Server | Connected: 127.0.0.1:17244
+2026-12-03 21:17:14,945 | INFO     | Server | Accepted connection from 127.0.0.1:17245
+2026-12-03 21:17:14,945 | INFO     | PubSubBroker | Client 127.0.0.1:17244 subscribed to sports.nfl
+2026-12-03 21:17:14,947 | INFO     | Server | Connected: 127.0.0.1:17245
+2026-12-03 21:17:14,947 | INFO     | Server | Accepted connection from 127.0.0.1:17246
+2026-12-03 21:17:14,948 | INFO     | PubSubBroker | Client 127.0.0.1:17245 subscribed to weather
+2026-12-03 21:17:14,953 | INFO     | Server | Connected: 127.0.0.1:17246
+2026-12-03 21:17:14,953 | INFO     | Server | Accepted connection from 127.0.0.1:17247
+2026-12-03 21:17:14,953 | INFO     | PubSubBroker | Client 127.0.0.1:17246 subscribed to finance
+2026-12-03 21:17:14,955 | INFO     | Server | Connected: 127.0.0.1:17247
+2026-12-03 21:17:14,955 | INFO     | Server | Accepted connection from 127.0.0.1:17248
+2026-12-03 21:17:14,956 | INFO     | PubSubBroker | Client 127.0.0.1:17247 subscribed to sports.nfl
+2026-12-03 21:17:14,958 | INFO     | Server | Connected: 127.0.0.1:17248
+2026-12-03 21:17:14,958 | INFO     | Server | Accepted connection from 127.0.0.1:17249
+2026-12-03 21:17:14,959 | INFO     | PubSubBroker | Client 127.0.0.1:17248 subscribed to sports
+2026-12-03 21:17:14,962 | INFO     | Server | Connected: 127.0.0.1:17249
+2026-12-03 21:17:14,962 | INFO     | Server | Accepted connection from 127.0.0.1:17250
+2026-12-03 21:17:14,963 | INFO     | PubSubBroker | Client 127.0.0.1:17249 subscribed to sports
+2026-12-03 21:17:14,969 | INFO     | Server | Connected: 127.0.0.1:17250
+2026-12-03 21:17:14,969 | INFO     | Server | Accepted connection from 127.0.0.1:17251
+2026-12-03 21:17:14,970 | INFO     | PubSubBroker | Client 127.0.0.1:17250 subscribed to weather
+2026-12-03 21:17:14,971 | INFO     | Server | Connected: 127.0.0.1:17251
+2026-12-03 21:17:14,972 | INFO     | Server | Accepted connection from 127.0.0.1:17252
+2026-12-03 21:17:14,973 | INFO     | PubSubBroker | Client 127.0.0.1:17251 subscribed to finance.stocks
+2026-12-03 21:17:14,976 | INFO     | Server | Connected: 127.0.0.1:17252
+2026-12-03 21:17:14,976 | INFO     | Server | Accepted connection from 127.0.0.1:17253
+2026-12-03 21:17:14,977 | INFO     | PubSubBroker | Client 127.0.0.1:17252 subscribed to news
+2026-12-03 21:17:14,980 | INFO     | Server | Connected: 127.0.0.1:17253
+2026-12-03 21:17:14,980 | INFO     | Server | Accepted connection from 127.0.0.1:17254
+2026-12-03 21:17:14,983 | INFO     | PubSubBroker | Client 127.0.0.1:17253 subscribed to finance.crypto
+2026-12-03 21:17:14,986 | INFO     | Server | Connected: 127.0.0.1:17254
+2026-12-03 21:17:14,986 | INFO     | Server | Accepted connection from 127.0.0.1:17255
+2026-12-03 21:17:14,987 | INFO     | PubSubBroker | Client 127.0.0.1:17254 subscribed to sports.nfl
+2026-12-03 21:17:14,990 | INFO     | Server | Connected: 127.0.0.1:17255
+2026-12-03 21:17:14,990 | INFO     | Server | Accepted connection from 127.0.0.1:17256
+2026-12-03 21:17:14,992 | INFO     | PubSubBroker | Client 127.0.0.1:17255 subscribed to sports.nfl
+2026-12-03 21:17:14,997 | INFO     | Server | Connected: 127.0.0.1:17256
+2026-12-03 21:17:14,997 | INFO     | Server | Accepted connection from 127.0.0.1:17257
+2026-12-03 21:17:14,999 | INFO     | PubSubBroker | Client 127.0.0.1:17256 subscribed to sports.nfl
+2026-12-03 21:17:15,000 | INFO     | Server | Connected: 127.0.0.1:17257
+2026-12-03 21:17:15,001 | INFO     | PubSubBroker | Client 127.0.0.1:17257 subscribed to sports.nba
+2026-12-03 21:17:16,730 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50
+2026-12-03 21:17:25,831 | INFO     | Server | Accepted connection from 127.0.0.1:17259
+2026-12-03 21:17:25,831 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,831 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,832 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,834 | INFO     | Server | Connected: 127.0.0.1:17259
+2026-12-03 21:17:25,832 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,834 | INFO     | Server | Accepted connection from 127.0.0.1:17260
+2026-12-03 21:17:25,833 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,834 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:25,834 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,834 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,835 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,836 | INFO     | Server | Connected: 127.0.0.1:17260
+2026-12-03 21:17:25,835 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,836 | INFO     | Client | Connected to 127.0.0.1:10000
+2026-12-03 21:17:25,836 | INFO     | Server | Accepted connection from 127.0.0.1:17258
+2026-12-03 21:17:25,837 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:25,842 | INFO     | Server | Connected: 127.0.0.1:17258
+2026-12-03 21:17:25,842 | INFO     | Server | Accepted connection from 127.0.0.1:17261
+2026-12-03 21:17:25,845 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:25,849 | INFO     | Server | Connected: 127.0.0.1:17261
+2026-12-03 21:17:25,850 | INFO     | Server | Accepted connection from 127.0.0.1:17262
+2026-12-03 21:17:25,851 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:25,854 | INFO     | Server | Connected: 127.0.0.1:17262
+2026-12-03 21:17:25,854 | INFO     | Server | Accepted connection from 127.0.0.1:17263
+2026-12-03 21:17:25,855 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:25,858 | INFO     | Server | Connected: 127.0.0.1:17263
+2026-12-03 21:17:25,858 | INFO     | Server | Accepted connection from 127.0.0.1:17264
+2026-12-03 21:17:25,860 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:25,866 | INFO     | Server | Connected: 127.0.0.1:17264
+2026-12-03 21:17:25,866 | INFO     | Server | Accepted connection from 127.0.0.1:17266
+2026-12-03 21:17:25,867 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:25,870 | INFO     | Server | Connected: 127.0.0.1:17266
+2026-12-03 21:17:25,870 | INFO     | Server | Accepted connection from 127.0.0.1:17265
+2026-12-03 21:17:25,871 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:25,874 | INFO     | Server | Connected: 127.0.0.1:17265
+2026-12-03 21:17:25,874 | INFO     | Server | Accepted connection from 127.0.0.1:17267
+2026-12-03 21:17:25,875 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:25,879 | INFO     | Server | Connected: 127.0.0.1:17267
+2026-12-03 21:17:25,880 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:25,918 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:25,921 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:25,965 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:25,967 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,037 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,088 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:26,135 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,151 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,168 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:26,172 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:26,198 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:26,208 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,281 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:26,292 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:26,330 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,373 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:26,388 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:26,398 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:26,468 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:26,504 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:26,528 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,548 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:26,568 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:26,584 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,595 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:26,644 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:26,661 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:26,676 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,702 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:26,703 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:26,736 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50
+2026-12-03 21:17:26,817 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:26,844 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:26,847 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:26,904 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:26,930 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:26,950 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:26,982 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:27,005 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:27,015 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:27,042 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:27,047 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:27,048 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:27,105 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:27,127 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:27,134 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:27,136 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:27,173 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:27,197 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:27,278 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:27,310 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:27,341 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:27,351 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:27,358 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:27,361 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:27,398 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:27,399 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:27,407 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:27,430 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:27,536 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:27,551 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:27,600 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:27,610 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:27,709 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:27,752 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:27,798 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:27,800 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:27,812 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:27,813 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:27,817 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:27,837 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:27,882 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:27,892 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:27,988 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:27,989 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:28,007 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:28,039 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:28,039 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:28,101 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:28,136 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:28,166 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:28,168 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:28,198 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:28,199 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:28,201 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:28,207 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:28,264 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:28,284 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:28,349 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:28,397 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:28,399 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:28,404 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:28,438 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:28,442 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:28,475 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:28,479 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:28,627 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:28,632 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:28,633 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:28,634 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:28,690 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:28,702 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:28,706 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:28,721 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:28,789 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:28,810 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:28,840 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:28,867 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:28,877 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:28,887 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:29,009 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:29,018 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:29,020 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:29,107 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:29,113 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:29,137 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:29,154 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:29,158 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:29,221 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:29,223 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:29,304 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:29,373 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:29,388 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:29,400 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:29,420 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:29,434 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:29,449 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:29,487 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:29,493 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:29,503 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:29,538 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:29,545 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:29,550 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:29,552 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:29,567 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:29,641 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:29,642 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:29,660 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:29,719 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:29,734 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:29,748 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:29,815 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:29,830 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:29,851 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:29,875 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:29,879 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:29,922 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:29,961 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:29,979 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:29,994 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:30,013 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:30,087 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:30,090 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:30,124 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:30,127 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:30,170 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:30,192 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:30,201 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:30,218 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:30,226 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:30,239 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:30,294 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:30,302 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:30,323 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:30,368 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:30,372 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:30,391 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:30,464 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:30,504 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:30,511 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:30,538 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:30,561 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:30,579 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:30,589 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:30,611 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:30,617 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:30,632 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:30,661 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:30,740 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:30,852 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:30,858 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:30,869 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:30,884 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:30,884 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:30,935 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:30,979 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:31,006 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:31,009 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:31,010 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:31,018 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:31,032 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:31,057 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:31,088 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:31,101 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:31,157 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:31,171 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:31,240 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:31,245 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:31,254 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:31,329 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:31,343 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:31,397 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:31,416 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:31,447 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:31,456 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:31,471 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:31,488 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:31,494 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:31,582 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:31,587 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:31,588 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:31,593 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:31,638 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:31,638 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:31,640 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:31,666 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:31,678 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:31,683 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:31,691 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:31,710 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:31,744 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:31,762 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:31,794 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:31,824 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:31,848 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:31,856 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:31,877 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:31,903 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:31,917 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:31,936 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:31,969 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:31,992 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:32,039 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:32,106 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:32,113 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:32,152 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:32,168 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:32,191 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:32,234 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:32,328 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:32,345 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:32,356 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:32,366 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:32,389 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:32,429 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:32,431 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:32,491 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:32,532 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:32,538 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:32,600 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:32,626 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:32,663 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:32,718 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:32,744 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:32,761 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:32,782 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:32,786 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:32,794 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:32,808 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:32,814 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:32,817 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:32,825 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:32,829 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:32,836 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:32,847 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:32,967 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:32,968 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:33,004 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:33,037 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:33,051 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:33,144 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:33,196 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:33,212 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:33,217 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:33,229 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:33,231 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:33,255 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:33,261 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:33,274 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:33,278 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:33,309 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:33,339 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:33,370 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:33,380 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:33,398 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:33,422 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:33,446 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:33,457 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:33,484 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:33,485 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:33,486 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:33,534 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:33,569 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:33,592 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:33,654 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:33,660 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:33,673 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:33,707 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:33,718 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:33,719 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:33,863 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:33,863 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:33,906 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:33,907 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:33,942 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:33,945 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:33,972 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:33,973 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:34,010 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:34,026 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:34,135 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:34,138 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:34,146 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:34,152 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:34,157 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:34,169 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:34,188 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:34,192 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:34,263 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:34,308 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:34,320 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:34,429 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:34,434 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:34,437 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:34,444 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:34,482 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:34,494 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:34,513 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:34,520 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:34,527 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:34,588 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:34,607 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:34,614 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:34,628 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:34,689 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:34,691 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:34,705 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:34,716 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:34,729 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:34,730 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:34,758 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:34,761 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:34,787 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:34,800 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:34,816 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:34,827 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:34,893 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:34,924 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:34,940 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:34,952 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:34,961 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:34,983 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:35,002 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:35,018 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:35,100 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:35,107 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:35,112 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:35,122 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:35,211 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:35,213 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:35,226 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:35,264 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:35,266 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:35,287 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:35,288 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:35,313 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:35,360 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:35,391 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:35,448 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:35,479 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:35,614 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:35,650 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:35,655 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:35,659 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:35,671 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:35,679 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:35,681 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:35,700 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:35,730 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:35,817 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:35,830 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:35,841 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:35,870 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:35,893 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:35,908 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:35,963 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:35,972 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:35,992 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:36,007 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:36,050 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:36,082 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:36,093 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:36,114 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:36,121 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:36,177 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:36,276 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:36,291 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:36,308 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:36,308 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:36,317 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:36,339 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:36,341 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:36,353 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:36,363 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:36,370 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:36,391 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:36,405 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:36,421 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:36,433 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:36,452 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:36,478 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:36,479 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:36,515 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:36,516 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:36,519 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:36,549 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:36,613 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:36,628 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:36,669 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:36,735 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:36,740 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50
+2026-12-03 21:17:36,766 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:36,767 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:36,793 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:36,870 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:36,873 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:36,877 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:36,936 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:36,965 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:37,000 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:37,010 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:37,014 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:37,049 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:37,159 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:37,175 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:37,176 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:37,283 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:37,297 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:37,309 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:37,314 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:37,352 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:37,354 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:37,362 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:37,367 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:37,383 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:37,394 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:37,417 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:37,442 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:37,517 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:37,567 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:37,570 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:37,575 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:37,576 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:37,657 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:37,680 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:37,691 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:37,697 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:37,748 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:37,791 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:37,816 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:37,821 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:37,830 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:37,885 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:37,886 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:37,916 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:37,934 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:37,965 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:37,968 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:37,987 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:38,039 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:38,066 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:38,084 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:38,090 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:38,093 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:38,096 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:38,098 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:38,121 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:38,125 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:38,135 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:38,216 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:38,283 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:38,315 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:38,351 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:38,354 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:38,369 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:38,405 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:38,431 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:38,438 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:38,441 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:38,449 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:38,453 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:38,459 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:38,463 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:38,500 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:38,561 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:38,581 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:38,606 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:38,618 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:38,624 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:38,644 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:38,655 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:38,709 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:38,761 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:38,781 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:38,824 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:38,842 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:38,856 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:38,896 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:38,934 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:38,959 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:38,960 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:38,995 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:39,005 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:39,060 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:39,094 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:39,113 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:39,116 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:39,141 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:39,190 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:39,213 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:39,251 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:39,301 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:39,324 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:39,347 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:39,413 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:39,427 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:39,431 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:39,487 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:39,500 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:39,503 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:39,520 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:39,570 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:39,691 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:39,692 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:39,720 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:39,738 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:39,763 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:39,804 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:39,855 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:39,902 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:39,917 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:39,930 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:39,998 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:40,096 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:40,100 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:40,171 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:40,190 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:40,194 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:40,196 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:40,224 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:40,228 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:40,308 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:40,330 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:40,338 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:40,375 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:40,388 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:40,395 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:40,406 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:40,408 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:40,465 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:40,497 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:40,580 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:40,613 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:40,614 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:40,630 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:40,709 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:40,723 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:40,787 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:40,813 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:40,829 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:40,837 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:40,845 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:40,891 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:40,917 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:40,943 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:41,094 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:41,176 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:41,181 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:41,204 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:41,205 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:41,217 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:41,241 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:41,270 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:41,281 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:41,323 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:41,328 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:41,332 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:41,343 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:41,347 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:41,410 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:41,413 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:41,475 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:41,492 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:41,541 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:41,547 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:41,548 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:41,554 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:41,577 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:41,603 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:41,612 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:41,649 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:41,697 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:41,703 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:41,753 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:41,865 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:41,872 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:41,909 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:41,959 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:41,973 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:42,018 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:42,041 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:42,056 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:42,062 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:42,065 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:42,104 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:42,110 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:42,151 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:42,152 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:42,164 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:42,171 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:42,176 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:42,236 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:42,272 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:42,280 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:42,281 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:42,290 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:42,355 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:42,376 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:42,395 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:42,437 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:42,453 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:42,506 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:42,527 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:42,536 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:42,537 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:42,557 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:42,560 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:42,565 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:42,568 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:42,588 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:42,606 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:42,670 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:42,681 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:42,723 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:42,744 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:42,779 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:42,834 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:42,837 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:42,839 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:42,884 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:42,925 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:42,949 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:42,963 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:42,991 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:42,995 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:43,010 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:43,015 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:43,020 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:43,033 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:43,037 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:43,044 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:43,103 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:43,153 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:43,165 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:43,168 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:43,176 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:43,188 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:43,213 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:43,231 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:43,270 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:43,271 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:43,302 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:43,318 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:43,332 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:43,340 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:43,430 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:43,468 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:43,471 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:43,512 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:43,572 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:43,597 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:43,622 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:43,630 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:43,643 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:43,648 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:43,726 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:43,782 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:43,810 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:43,849 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:43,850 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:43,851 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:43,881 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:43,888 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:43,929 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:43,937 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:43,938 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:43,943 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:43,974 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:44,034 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:44,065 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:44,113 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:44,140 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:44,152 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:44,157 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:44,170 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:44,263 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:44,264 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:44,281 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:44,313 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:44,345 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:44,351 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:44,355 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:44,355 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:44,446 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:44,451 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:44,516 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:44,523 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:44,533 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:44,557 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:44,559 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:44,582 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:44,590 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:44,630 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:44,646 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:44,662 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:44,663 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:44,664 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:44,702 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:44,718 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:44,734 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:44,738 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:44,774 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:44,791 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:44,812 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:44,816 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:44,873 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:44,889 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:44,899 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:44,957 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:44,985 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:45,007 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:45,011 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:45,027 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:45,029 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:45,037 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:45,063 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:45,092 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:45,103 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:45,118 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:45,139 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:45,168 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:45,201 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:45,283 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:45,302 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:45,337 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:45,352 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:45,361 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:45,366 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:45,375 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:45,402 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:45,404 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:45,408 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:45,521 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:45,522 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:45,526 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:45,530 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:45,566 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:45,587 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:45,598 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:45,616 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:45,645 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:45,663 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:45,664 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:45,742 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:45,791 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:45,839 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:45,843 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:45,867 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:45,877 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:45,887 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:45,910 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:45,935 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:45,960 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:45,982 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:45,994 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:45,994 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:45,994 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:46,089 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:46,108 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:46,176 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:46,203 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:46,208 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:46,210 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:46,323 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:46,323 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:46,363 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:46,389 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:46,438 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:46,452 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:46,463 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:46,490 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:46,517 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:46,524 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:46,609 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:46,655 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:46,667 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:46,683 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:46,729 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:46,739 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:46,741 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:46,749 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50
+2026-12-03 21:17:46,754 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:46,804 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:46,810 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:46,829 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:46,842 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:46,896 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:46,903 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:46,906 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:46,920 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:46,984 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:46,995 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:47,008 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:47,015 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:47,024 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:47,055 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:47,087 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:47,088 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:47,111 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:47,144 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:47,207 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:47,244 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:47,253 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:47,297 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:47,330 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:47,340 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:47,361 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:47,398 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:47,427 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:47,436 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:47,453 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:47,458 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:47,473 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:47,494 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:47,496 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:47,531 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:47,546 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:47,547 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:47,606 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:47,620 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:47,629 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:47,635 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:47,703 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:47,723 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:47,741 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:47,753 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:47,813 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:47,830 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:47,840 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:47,867 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:47,903 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:47,969 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:47,977 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:48,003 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:48,033 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:48,046 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:48,068 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:48,093 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:48,096 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:48,139 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:48,162 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:48,170 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:48,176 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:48,208 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:48,225 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:48,228 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:48,232 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:48,265 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:48,315 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:48,316 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:48,337 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:48,384 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:48,430 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:48,504 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:48,566 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:48,585 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:48,588 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:48,589 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:48,625 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:48,646 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:48,656 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:48,659 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:48,712 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:48,797 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:48,800 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:48,801 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:48,810 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:48,815 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:48,822 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:48,840 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:48,843 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:48,890 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:48,890 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:48,894 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:48,902 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:48,910 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:48,931 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:48,933 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:48,951 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:48,982 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:48,987 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:49,028 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:49,029 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:49,041 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:49,062 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:49,068 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:49,072 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:49,103 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:49,108 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:49,175 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:49,203 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:49,316 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:49,319 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:49,343 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:49,380 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:49,382 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:49,386 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:49,394 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:49,402 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:49,413 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:49,450 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:49,503 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:49,521 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:49,577 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:49,600 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:49,619 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:49,642 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:49,665 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:49,666 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:49,740 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:49,810 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:49,816 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:49,824 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:49,833 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:49,875 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:49,901 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:49,916 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:49,977 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:50,012 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:50,016 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:50,044 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:50,061 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:50,092 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:50,097 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:50,122 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:50,181 | INFO     | PubSubBroker | Removed client 127.0.0.1:17262
+2026-12-03 21:17:50,181 | INFO     | Server | Disconnected: 127.0.0.1:17262
+2026-12-03 21:17:50,208 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:50,224 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:50,240 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:50,258 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:50,284 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:50,297 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:50,354 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:50,367 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:50,420 | INFO     | PubSubBroker | Publishing topic=sports.nba to 6 subscriber(s)
+2026-12-03 21:17:50,433 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:50,469 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:50,487 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:50,504 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:50,512 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:50,521 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:50,549 | INFO     | PubSubBroker | Removed client 127.0.0.1:17264
+2026-12-03 21:17:50,550 | INFO     | Server | Disconnected: 127.0.0.1:17264
+2026-12-03 21:17:50,593 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:50,619 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:50,668 | INFO     | PubSubBroker | Publishing topic=finance to 6 subscriber(s)
+2026-12-03 21:17:50,677 | INFO     | PubSubBroker | Removed client 127.0.0.1:17258
+2026-12-03 21:17:50,678 | INFO     | Server | Disconnected: 127.0.0.1:17258
+2026-12-03 21:17:50,693 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:50,808 | INFO     | PubSubBroker | Removed client 127.0.0.1:17259
+2026-12-03 21:17:50,808 | INFO     | Server | Disconnected: 127.0.0.1:17259
+2026-12-03 21:17:50,830 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:50,884 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:50,885 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:50,925 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:51,101 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:51,102 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:51,133 | INFO     | PubSubBroker | Publishing topic=sports.nfl to 8 subscriber(s)
+2026-12-03 21:17:51,153 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:51,160 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:51,188 | INFO     | PubSubBroker | Publishing topic=finance.crypto to 1 subscriber(s)
+2026-12-03 21:17:51,232 | INFO     | PubSubBroker | Publishing topic=weather to 6 subscriber(s)
+2026-12-03 21:17:51,271 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:51,371 | INFO     | PubSubBroker | Publishing topic=weather.tx to 6 subscriber(s)
+2026-12-03 21:17:51,420 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:51,423 | INFO     | PubSubBroker | Publishing topic=finance.stocks to 5 subscriber(s)
+2026-12-03 21:17:51,443 | INFO     | PubSubBroker | Publishing topic=sports to 5 subscriber(s)
+2026-12-03 21:17:51,450 | INFO     | PubSubBroker | Publishing topic=news to 7 subscriber(s)
+2026-12-03 21:17:51,529 | INFO     | PubSubBroker | Removed client 127.0.0.1:17260
+2026-12-03 21:17:51,530 | INFO     | Server | Disconnected: 127.0.0.1:17260
+2026-12-03 21:17:51,600 | INFO     | PubSubBroker | Removed client 127.0.0.1:17263
+2026-12-03 21:17:51,601 | INFO     | Server | Disconnected: 127.0.0.1:17263
+2026-12-03 21:17:51,620 | INFO     | PubSubBroker | Publishing topic=sports.mlb to 0 subscriber(s)
+2026-12-03 21:17:51,737 | INFO     | PubSubBroker | Removed client 127.0.0.1:17265
+2026-12-03 21:17:51,737 | INFO     | Server | Disconnected: 127.0.0.1:17265
+2026-12-03 21:17:51,773 | INFO     | PubSubBroker | Removed client 127.0.0.1:17266
+2026-12-03 21:17:51,774 | INFO     | Server | Disconnected: 127.0.0.1:17266
+2026-12-03 21:17:51,814 | INFO     | PubSubBroker | Publishing topic=weather.ca to 0 subscriber(s)
+2026-12-03 21:17:51,838 | INFO     | PubSubBroker | Removed client 127.0.0.1:17261
+2026-12-03 21:17:51,838 | INFO     | Server | Disconnected: 127.0.0.1:17261
+2026-12-03 21:17:51,966 | INFO     | PubSubBroker | Removed client 127.0.0.1:17267
+2026-12-03 21:17:51,967 | INFO     | Server | Disconnected: 127.0.0.1:17267
+2026-12-03 21:17:56,755 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50
+2026-12-03 21:18:06,761 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50
+2026-12-03 21:18:16,768 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50
+2026-12-03 21:18:26,776 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50
+2026-12-03 21:18:36,784 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50
+2026-12-03 21:18:46,790 | INFO     | PubSubBroker | SERVER HEARTBEAT clients=50

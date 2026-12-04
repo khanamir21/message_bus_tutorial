@@ -4,11 +4,18 @@ import threading
 import time
 from datetime import UTC, datetime
 
+from logger_config import get_logger
+
 
 class PubSubBroker:
+
     HEARTBEAT_SLEEP_INTERVAL: int = 10
 
     def __init__(self):
+
+        self.logger = get_logger(
+            self.__class__.__name__
+        )
 
         self.lock = threading.Lock()
 
@@ -21,14 +28,22 @@ class PubSubBroker:
         # client_id -> set(topics)
         #
         self.client_subscriptions = {}
-        print("Creating broker")
+
+        self.logger.info(
+            "Creating broker"
+        )
+
         self.heartbeat_thread = threading.Thread(
             target=self._heartbeat_loop,
             daemon=True,
+            name="HeartbeatThread",
         )
 
         self.heartbeat_thread.start()
-        print("Starting heartbeat thread")
+
+        self.logger.info(
+            "Heartbeat thread started"
+        )
 
     #
     # Topic Matching
@@ -44,9 +59,15 @@ class PubSubBroker:
             return True
 
         if subscription.endswith(".*"):
+
             prefix = subscription[:-2]
 
-            return topic == prefix or topic.startswith(prefix + ".")
+            return (
+                topic == prefix
+                or topic.startswith(
+                    prefix + "."
+                )
+            )
 
         return subscription == topic
 
@@ -60,16 +81,33 @@ class PubSubBroker:
         client_id,
         conn,
     ):
+
         with self.lock:
+
             if topic not in self.topic_subscribers:
                 self.topic_subscribers[topic] = {}
 
-            self.topic_subscribers[topic][client_id] = conn
+            self.topic_subscribers[topic][
+                client_id
+            ] = conn
 
-            if client_id not in self.client_subscriptions:
-                self.client_subscriptions[client_id] = set()
+            if (
+                client_id
+                not in self.client_subscriptions
+            ):
+                self.client_subscriptions[
+                    client_id
+                ] = set()
 
-            self.client_subscriptions[client_id].add(topic)
+            self.client_subscriptions[
+                client_id
+            ].add(topic)
+
+        self.logger.info(
+            "Client %s subscribed to %s",
+            client_id,
+            topic,
+        )
 
     #
     # Unsubscribe
@@ -80,43 +118,53 @@ class PubSubBroker:
         topic,
         client_id,
     ):
+
         with self.lock:
-            #
-            # Remove client from topic
-            #
-            subscribers = self.topic_subscribers.get(topic)
+
+            subscribers = (
+                self.topic_subscribers.get(
+                    topic
+                )
+            )
 
             if subscribers is not None:
+
                 subscribers.pop(
                     client_id,
                     None,
                 )
 
-                #
-                # Remove empty topic
-                #
                 if len(subscribers) == 0:
+
                     self.topic_subscribers.pop(
                         topic,
                         None,
                     )
 
-            #
-            # Remove topic from client's subscriptions
-            #
-            subscriptions = self.client_subscriptions.get(client_id)
+            subscriptions = (
+                self.client_subscriptions.get(
+                    client_id
+                )
+            )
 
             if subscriptions is not None:
-                subscriptions.discard(topic)
 
-                #
-                # Remove client if no subscriptions remain
-                #
+                subscriptions.discard(
+                    topic
+                )
+
                 if len(subscriptions) == 0:
+
                     self.client_subscriptions.pop(
                         client_id,
                         None,
                     )
+
+        self.logger.info(
+            "Client %s unsubscribed from %s",
+            client_id,
+            topic,
+        )
 
     #
     # Publish
@@ -130,17 +178,29 @@ class PubSubBroker:
     ):
 
         with self.lock:
+
             targets = {}
 
             for (
                 subscription,
                 subscribers,
-            ) in self.topic_subscribers.items():
+            ) in (
+                self.topic_subscribers.items()
+            ):
+
                 if self.topic_matches(
                     subscription,
                     topic,
                 ):
-                    targets.update(subscribers)
+                    targets.update(
+                        subscribers
+                    )
+
+        self.logger.info(
+            "Publishing topic=%s to %d subscriber(s)",
+            topic,
+            len(targets),
+        )
 
         count = 0
 
@@ -152,8 +212,13 @@ class PubSubBroker:
             "payload": payload,
         }
 
-        for client_id, conn in targets.items():
+        for (
+            client_id,
+            conn,
+        ) in targets.items():
+
             try:
+
                 send_func(
                     conn,
                     event,
@@ -161,11 +226,23 @@ class PubSubBroker:
 
                 count += 1
 
-            except Exception:
-                dead_clients.append(client_id)
+            except Exception as ex:
+
+                self.logger.warning(
+                    "Publish failed for %s: %s",
+                    client_id,
+                    ex,
+                )
+
+                dead_clients.append(
+                    client_id
+                )
 
         for client_id in dead_clients:
-            self.remove_client(client_id)
+
+            self.remove_client(
+                client_id
+            )
 
         return count
 
@@ -176,7 +253,10 @@ class PubSubBroker:
     def topics(self):
 
         with self.lock:
-            return sorted(self.topic_subscribers.keys())
+
+            return sorted(
+                self.topic_subscribers.keys()
+            )
 
     #
     # Subscriptions
@@ -188,12 +268,17 @@ class PubSubBroker:
     ):
 
         with self.lock:
-            subscriptions = self.client_subscriptions.get(
-                client_id,
-                set(),
+
+            subscriptions = (
+                self.client_subscriptions.get(
+                    client_id,
+                    set(),
+                )
             )
 
-            return sorted(subscriptions)
+            return sorted(
+                subscriptions
+            )
 
     #
     # Remove Client
@@ -205,7 +290,10 @@ class PubSubBroker:
     ):
 
         with self.lock:
-            for subscribers in self.topic_subscribers.values():
+
+            for subscribers in (
+                self.topic_subscribers.values()
+            ):
                 subscribers.pop(
                     client_id,
                     None,
@@ -216,48 +304,95 @@ class PubSubBroker:
                 None,
             )
 
+        self.logger.info(
+            "Removed client %s",
+            client_id,
+        )
+
     #
     # Heartbeat
     #
 
     def _heartbeat_loop(self):
+
+        self.logger.info(
+            "Heartbeat loop running"
+        )
+
         while True:
-            time.sleep(self.HEARTBEAT_SLEEP_INTERVAL)
+
+            time.sleep(
+                self.HEARTBEAT_SLEEP_INTERVAL
+            )
+
             self.send_heartbeat()
 
     def send_heartbeat(self):
 
         with self.lock:
+
             clients = {}
 
             #
-            # Deduplicate clients that may
-            # be subscribed to multiple topics
+            # Deduplicate clients
             #
-            for subscribers in self.topic_subscribers.values():
-                clients.update(subscribers)
+            for subscribers in (
+                self.topic_subscribers.values()
+            ):
+                clients.update(
+                    subscribers
+                )
 
-        print(f"SERVER HEARTBEAT clients={len(clients)}")
+        self.logger.info(
+            "SERVER HEARTBEAT clients=%d",
+            len(clients),
+        )
 
         dead_clients = []
 
-        for client_id, conn in clients.items():
+        for (
+            client_id,
+            conn,
+        ) in clients.items():
+
             try:
-                from protocol import send_message
+
+                from protocol import (
+                    send_message,
+                )
 
                 send_message(
                     conn,
                     {
                         "type": "heartbeat",
                         "timestamp": time.time(),
-                        "created_at": datetime.now(UTC).isoformat(),
+                        "created_at": (
+                            datetime.now(
+                                UTC
+                            ).isoformat()
+                        ),
                     },
                 )
 
-            except Exception:
-                dead_clients.append(client_id)
+            except Exception as ex:
+
+                self.logger.warning(
+                    "Heartbeat failed for %s: %s",
+                    client_id,
+                    ex,
+                )
+
+                dead_clients.append(
+                    client_id
+                )
 
         for client_id in dead_clients:
-            self.remove_client(client_id)
 
-            print(f"Removed dead client {client_id}")
+            self.remove_client(
+                client_id
+            )
+
+            self.logger.warning(
+                "Removed dead client %s",
+                client_id,
+            )

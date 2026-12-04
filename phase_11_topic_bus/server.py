@@ -3,6 +3,7 @@
 import socket
 import threading
 
+from logger_config import get_logger
 from protocol import (
     recv_message,
     send_message,
@@ -14,12 +15,13 @@ class Server:
     def __init__(
         self,
         host="127.0.0.1",
-        port=8888,
+        port=10000,
     ):
         self.host = host
         self.port = port
 
         self.broker = PubSubBroker()
+        self.logger = get_logger(self.__class__.__name__)
 
     def handle_client(
         self,
@@ -29,13 +31,13 @@ class Server:
 
         client_id = f"{addr[0]}:{addr[1]}"
 
-        print(f"Connected: {client_id}")
+        self.logger.info("Connected: %s", client_id,)
 
         try:
             while True:
                 message = recv_message(conn)
 
-                print(f"RECEIVED FROM {client_id}: {message}")
+                self.logger.debug("RECEIVED FROM %s: %s", client_id, message,)
 
                 if not isinstance(
                     message,
@@ -210,10 +212,10 @@ class Server:
         ):
             pass
 
-        except Exception as ex:
+        except Exception:
             import traceback
 
-            print(f"Unexpected error for {client_id}: {ex}")
+            self.logger.exception("Unexpected error for %s", client_id,)
 
             traceback.print_exc()
 
@@ -225,7 +227,7 @@ class Server:
             except Exception:
                 pass
 
-            print(f"Disconnected: {client_id}")
+            self.logger.info("Disconnected: %s", client_id,)
 
     def run(self):
 
@@ -249,12 +251,12 @@ class Server:
 
         sock.listen()
 
-        print("PHASE 11 TOPIC BUS")
-
-        print(f"Serving on {self.host}:{self.port}")
+        self.logger.info("PHASE 11 TOPIC BUS")
+        self.logger.info("Serving on %s:%s",self.host,self.port, )
 
         while True:
             conn, addr = sock.accept()
+            self.logger.info("Accepted connection from %s:%s", addr[0], addr[1],)
 
             threading.Thread(
                 target=self.handle_client,
